@@ -4,7 +4,7 @@
 
 TransferIQ estimates player market values from performance data, explains each estimate with SHAP, and offers scouting, comparison, transfer-fee and contract views on top of a retrospective archive of predictions. It is built with Python (scikit-learn, XGBoost, SHAP), a FastAPI + MySQL backend and a React + TypeScript frontend.
 
-> \*\*Historical research only.\*\* TransferIQ does not provide live valuations, squad availability or transfer advice, and its models have not been tested on fresh, independent data. See \[Limitations](#limitations).
+> \\\*\\\*Historical research only.\\\*\\\* TransferIQ does not provide live valuations, squad availability or transfer advice, and its models have not been tested on fresh, independent data. See \\\[Limitations](#limitations).
 
 ## Features
 
@@ -51,7 +51,7 @@ Main endpoints (`/api/v1`): `/overview`, `/players`, `/players/{id}`, `/players/
 ## Project layout
 
 ```
-backend/     FastAPI application (services\_api.py is the full app)
+backend/     FastAPI application (services\\\_api.py is the full app)
 frontend/    React + TypeScript interface
 database/    MySQL schemas and population scripts
 src/         Data preparation, modelling, evaluation and explainability scripts
@@ -59,7 +59,7 @@ plots/       Figures produced by the analysis scripts
 results/     Aggregate evaluation outputs (player-level files are not published)
 models/      Trained models (not published; regenerate with src/)
 data/        Source data (not published; see docs/DATA.md)
-app.py, app\_v2.py   Earlier Streamlit prototypes
+app.py, app\\\_v2.py   Earlier Streamlit prototypes
 ```
 
 ## Running it locally
@@ -71,19 +71,19 @@ The data and trained models are not in this repository, so the full application 
 ```bash
 # 1. Python environment
 python -m venv venv
-venv\\Scripts\\activate            # Windows (use source venv/bin/activate on macOS/Linux)
+venv\\\\Scripts\\\\activate            # Windows (use source venv/bin/activate on macOS/Linux)
 pip install -r requirements.txt  # add requirements-research.txt to run the src/ scripts
 
 # 2. Database: create a database named "transferiq" and two MySQL users:
 
-\#    "transferiq\_loader" (write access, used by database/populate\_\*.py) and
+\\#    "transferiq\\\_loader" (write access, used by database/populate\\\_\\\*.py) and
 
-\#    "transferiq\_reader" (read-only, used by the API). Apply database/\*.sql,
+\\#    "transferiq\\\_reader" (read-only, used by the API). Apply database/\\\*.sql,
 
-\#    then run the populate scripts.
+\\#    then run the populate scripts.
 
 # 3. Start the API (prompts for the MySQL password; it is never stored)
-python -m backend.services\_api
+python -m backend.services\\\_api
 
 # 4. Start the interface in a second terminal
 cd frontend
@@ -105,7 +105,7 @@ Open http://127.0.0.1:5173.
 
 ## Data sources
 
-Valuation, contract and transfer data come from Transfermarkt (via a public dataset); event statistics come from Opta; expected-goals data comes from Understat. None of this data is redistributed here. Check each source's terms before reusing it.
+Valuation, contract and transfer data come from Transfermarkt; event statistics come from Opta; expected-goals data comes from Understat. The raw data is not included in this repository. Aggregate evaluation results and figures derived from it are included for documentation. Check each source's terms before reusing any data.
 
 ## Author
 
