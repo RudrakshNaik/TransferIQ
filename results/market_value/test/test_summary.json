@@ -1,0 +1,11 @@
+{
+  "selection_locked": true,
+  "refit": false,
+  "common_mae_improvement_eur_m": 0.36722439457202505,
+  "relative_improvement_pct": 3.912546855819512,
+  "player_cluster_bootstrap_95pct_eur_m": [
+    0.11030190130724819,
+    0.6069329079128452
+  ],
+  "note": "Descriptive player-cluster interval; does not account for shared season or club shocks."
+}

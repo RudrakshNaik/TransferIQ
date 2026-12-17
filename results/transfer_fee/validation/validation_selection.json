@@ -1,0 +1,20 @@
+{
+  "winner": "MedianFeeToValueRatio",
+  "train_rows": 137,
+  "validation_rows": 48,
+  "selection_metric": "mae_eur_m",
+  "features": [
+    "prior_market_value_m",
+    "age",
+    "snapshot_age_days",
+    "appearances_365d",
+    "minutes_played_365d",
+    "goals_365d",
+    "assists_365d",
+    "position"
+  ],
+  "output_unit": "EUR millions",
+  "target": "positive reported fee, transaction type unverified",
+  "ratio_baseline": 1.0611111111111111,
+  "test_scored": false
+}

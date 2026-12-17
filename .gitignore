@@ -1,0 +1,51 @@
+# ---- Python ----
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ---- Node / frontend ----
+node_modules/
+dist/
+*.local
+
+# ---- Secrets and local settings (never commit) ----
+.env
+.env.*
+!.env.example
+
+# ---- Stray local files ----
+/package-lock.json
+file_list.txt
+requirements_raw.txt
+
+# ---- Licensed or large source data: not redistributed ----
+data/
+
+# ---- Trained models (pickled .joblib files; regenerate with src/) ----
+*.joblib
+!models/.gitkeep
+
+# ---- Player-level result files (derived from licensed data) ----
+results/identity/
+results/understat/
+results/contracts/
+results/**/*predictions*.csv
+results/**/*local_explanations.csv
+results/**/*example_contributions.csv
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- More player-level or raw-derived result files ----
+results/**/*named_player*.csv
+results/**/*_features.csv
+results/market_value_v2/achievement_audit/*conflicts.csv
+results/market_value_v2/achievement_audit/*rejections.csv
+results/transfer_fee/transfer_candidate_audit.csv

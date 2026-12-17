@@ -1,0 +1,39 @@
+{
+  "folds": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "minimum_reference_rows": 30,
+  "minimum_minutes_for_rates": 450,
+  "basic_percentiles": [
+    "appearances_365d",
+    "minutes_played_365d",
+    "goals_per90",
+    "assists_per90"
+  ],
+  "advanced_percentiles": [
+    "opta_shots_per90",
+    "opta_shots_on_target_per90",
+    "opta_big_chances_created_per90",
+    "opta_shot_assists_per90",
+    "opta_dribbles_won_per90",
+    "opta_successful_passes_per90",
+    "opta_pass_accuracy_pct",
+    "opta_duels_won_per90",
+    "opta_duel_success_pct",
+    "opta_aerial_won_per90",
+    "opta_tackles_per90",
+    "opta_interceptions_per90",
+    "opta_clearances_per90",
+    "opta_recoveries_per90",
+    "opta_gk_saves_per90",
+    "opta_gk_clean_sheets_per90",
+    "opta_gk_goals_conceded_per90"
+  ],
+  "reference": "row-weighted earlier-season training records of same archived broad position; midrank; no validation reference fitting",
+  "selection": "development pooled MAE",
+  "test_used": false,
+  "deployment_model_saved": false
+}

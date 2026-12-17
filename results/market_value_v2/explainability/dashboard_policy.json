@@ -1,0 +1,12 @@
+{
+  "created_at_utc": "2026-12-12T12:47:13.877295+00:00",
+  "bundle_sha256": "041ababccc4be39cbd3bf9494e753b60aadd6e3bfd05a6781b1e55b0a9f4d541",
+  "retrospective_predictions_sha256": "10e1b32c5a97454c56fa1a7b2f236e3b306b5fc218912c26db1d59d27f0885fa",
+  "dashboard_candidate": "V2C_90d",
+  "selection_note": "Post-hoc provisional choice after viewing retrospective V1 test era; not independent model selection.",
+  "routing": "advanced V2C if history and advanced coverage; basic V2C if history only; otherwise V1 performance estimate (not next valuation forecast).",
+  "prospective_note": "Keep all four frozen models unchanged; pre-record predictions and chosen policy before new targets publish. No prospective score claimed.",
+  "explanation_units": "EUR millions of predicted residual; prior value is external anchor; base + SHAP sum + prior + clipping = final value.",
+  "sample": "Up to 250 seeded retrospective records per eligible model; named cases additional; descriptive, not causal.",
+  "model_refitted": false
+}

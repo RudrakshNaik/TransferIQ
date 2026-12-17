@@ -1,0 +1,1 @@
+Optional licensed player portraits: name files by Transfermarkt player ID, for example `418560.webp`. Supported extensions: webp, png, jpg, jpeg. Use one image per player. Only add files you have permission to distribute; keep attribution/license records as required. No external image requests. Initials remain the fallback. Restart Vite if a new file does not appear.

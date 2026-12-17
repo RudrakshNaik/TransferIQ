@@ -1,0 +1,28 @@
+{
+  "folds": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "features": [
+    "form_appearances_90d",
+    "form_minutes_90d",
+    "form_goals_90d",
+    "form_assists_90d",
+    "form_goals_per90_90d",
+    "form_assists_per90_90d",
+    "form_appearances_180d",
+    "form_minutes_180d",
+    "form_goals_180d",
+    "form_assists_180d",
+    "form_goals_per90_180d",
+    "form_assists_per90_180d"
+  ],
+  "windows": "[valuation date minus days, valuation date); positive-minute recorded EPL games only",
+  "reference": "same V2A residual HGB and cohorts; no V2B percentiles",
+  "missing": "zero recorded appearances/counts for empty window; undefined rates or missing event counts retained",
+  "selection": "pooled development MAE",
+  "test_used": false,
+  "deployment_model_saved": false
+}

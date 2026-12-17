@@ -1,0 +1,5 @@
+season_start,base_train_rows,eligible_train_rows,base_validation_rows,eligible_validation_rows,validation_fraction,mapped_validation_rows,annual_usable_validation_rows,empty_recent_eligible_rows
+2020,2217,2140,1322,1249,0.9447806354009077,1249,1249,107
+2021,3539,3389,929,891,0.9590958019375673,891,891,78
+2022,4468,4280,1056,1017,0.9630681818181818,1017,1017,84
+2023,5524,5297,1014,672,0.6627218934911243,931,854,67

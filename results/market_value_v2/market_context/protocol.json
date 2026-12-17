@@ -1,0 +1,29 @@
+{
+  "folds": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "market_features": [
+    "market_peer_median_log_change_90d",
+    "market_peer_share_increased_90d",
+    "market_peer_median_log_change_365d",
+    "market_peer_share_increased_365d"
+  ],
+  "calendar_features": [
+    "calendar_season_sin",
+    "calendar_season_cos"
+  ],
+  "minimum_other_players": 30,
+  "peer_window_days": [
+    90,
+    365
+  ],
+  "maximum_previous_update_gap_days": 365,
+  "peer_definition": "Latest eligible update per other player in window; all updates strictly before prediction date; current player excluded; no future data or same-day valuations",
+  "market_interpretation": "Descriptive observed valuation changes in retrospective development cohort, not inflation index; varying selection and update gaps",
+  "evaluation": "Same V2C HGB and common history/advanced cohort; sequential prior observed valuations allowed, models frozen within each fold",
+  "test_used": false,
+  "deployment_model_saved": false
+}

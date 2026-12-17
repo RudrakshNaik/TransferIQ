@@ -1,0 +1,5 @@
+season_start,train_rows,validation_rows,with_recorded_ucl_365d,with_recorded_epl_title,with_recorded_ucl_title
+2020,2217,1322,294,198,77
+2021,3539,929,209,125,84
+2022,4468,1056,265,127,105
+2023,5524,1014,272,93,99

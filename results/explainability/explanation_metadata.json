@@ -1,0 +1,12 @@
+{
+  "sample_split": "validation",
+  "sample_seed": 42,
+  "rows": {
+    "advanced_common": 250,
+    "basic_full": 250
+  },
+  "units": "log1p(EUR millions)",
+  "model_refitted": false,
+  "grouping": "Sum encoded category and missing-indicator SHAP contributions per original feature before computing mean absolute influence.",
+  "note": "Explanations describe model behavior, not causality. Samples differ by cohort; not a direct importance comparison."
+}

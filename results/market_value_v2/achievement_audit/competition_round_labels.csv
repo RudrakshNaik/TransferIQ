@@ -1,0 +1,858 @@
+competition_id,round,games
+AFAC,Final,1
+AFAC,Group A,6
+AFAC,Group B,6
+AFAC,Group C,6
+AFAC,Group D,6
+AFAC,Group E,6
+AFAC,Group F,6
+AFAC,Quarter-Finals,4
+AFAC,Round of 16,8
+AFAC,Semi-Finals,2
+BE1,1. Matchday,99
+BE1,10. Matchday,99
+BE1,11. Matchday,99
+BE1,12. Matchday,99
+BE1,13. Matchday,99
+BE1,14. Matchday,99
+BE1,15. Matchday,99
+BE1,16. Matchday,99
+BE1,17. Matchday,99
+BE1,18. Matchday,99
+BE1,19. Matchday,99
+BE1,2. Matchday,99
+BE1,20. Matchday,99
+BE1,21. Matchday,99
+BE1,22. Matchday,99
+BE1,23. Matchday,99
+BE1,24. Matchday,99
+BE1,25. Matchday,99
+BE1,26. Matchday,99
+BE1,27. Matchday,99
+BE1,28. Matchday,99
+BE1,29. Matchday,99
+BE1,3. Matchday,99
+BE1,30. Matchday,91
+BE1,31. Matchday,27
+BE1,32. Matchday,27
+BE1,33. Matchday,27
+BE1,34. Matchday,27
+BE1,4. Matchday,99
+BE1,5. Matchday,99
+BE1,6. Matchday,99
+BE1,7. Matchday,99
+BE1,8. Matchday,99
+BE1,9. Matchday,99
+BESC,Final,11
+CDR,4th round 1st leg,64
+CDR,4th round 2nd leg,63
+CDR,Final,12
+CDR,First Round,295
+CDR,First Round Replay,108
+CDR,Qualifying Round,50
+CDR,Quarter-Finals,20
+CDR,Quarter-Finals 1st leg,28
+CDR,Quarter-Finals 2nd leg,28
+CDR,Round of 16,40
+CDR,Second Round,140
+CDR,Second Round Replay,153
+CDR,Semi-Finals 1st Leg,24
+CDR,Semi-Finals 2nd Leg,24
+CDR,Third Round,80
+CDR,Third Round Replay,77
+CDR,intermediate stage 1st leg,48
+CDR,intermediate stage 2nd leg,48
+CDR,last 16 1st leg,56
+CDR,last 16 2nd leg,56
+CGB,Final,1
+CGB,First Round,36
+CGB,Fourth Round,8
+CGB,Quarter-Finals,4
+CGB,Second Round,24
+CGB,Semi-Finals 1st Leg,2
+CGB,Semi-Finals 2nd Leg,2
+CGB,Third Round,16
+CIT,Final,12
+CIT,First Round,210
+CIT,Fourth Round,72
+CIT,Qualifying Round,12
+CIT,Quarter-Finals,48
+CIT,Round of 16,96
+CIT,Second Round,202
+CIT,Semi-Finals 1st Leg,24
+CIT,Semi-Finals 2nd Leg,24
+CIT,Third Round,144
+CL,Final,12
+CL,Group A,144
+CL,Group B,144
+CL,Group C,144
+CL,Group D,144
+CL,Group E,144
+CL,Group F,144
+CL,Group G,144
+CL,Group H,144
+CL,Quarter-Finals,4
+CL,Quarter-Finals 1st leg,44
+CL,Quarter-Finals 2nd leg,44
+CL,Semi-Finals,2
+CL,Semi-Finals 1st Leg,22
+CL,Semi-Finals 2nd Leg,22
+CL,last 16 1st leg,96
+CL,last 16 2nd leg,96
+CLQ,3rd round 1st leg,139
+CLQ,3rd round 2nd leg,139
+CLQ,First Round,17
+CLQ,First Round 1st leg,99
+CLQ,First Round 2nd leg,99
+CLQ,Qualifying Round 1st leg,96
+CLQ,Qualifying Round 2nd leg,96
+CLQ,Second Round,13
+CLQ,Second Round 1st leg,163
+CLQ,Second Round 2nd leg,163
+CLQ,Third Round,8
+CLQ,intermediate stage,12
+CLQ,intermediate stage deciders,6
+COPA,Group A,6
+COPA,Group B,4
+COPA,Group C,4
+COPA,Group D,4
+DFB,Final,12
+DFB,First Round,384
+DFB,Quarter-Finals,48
+DFB,Round of 16,95
+DFB,Second Round,192
+DFB,Semi-Finals,24
+DFL,Final,12
+DK1,1. Matchday,76
+DK1,10. Matchday,76
+DK1,11. Matchday,76
+DK1,12. Matchday,76
+DK1,13. Matchday,76
+DK1,14. Matchday,76
+DK1,15. Matchday,76
+DK1,16. Matchday,76
+DK1,17. Matchday,76
+DK1,18. Matchday,76
+DK1,19. Matchday,76
+DK1,2. Matchday,76
+DK1,20. Matchday,76
+DK1,21. Matchday,76
+DK1,22. Matchday,76
+DK1,23. Matchday,52
+DK1,24. Matchday,52
+DK1,25. Matchday,52
+DK1,26. Matchday,52
+DK1,27. Matchday,24
+DK1,28. Matchday,24
+DK1,29. Matchday,24
+DK1,3. Matchday,76
+DK1,30. Matchday,24
+DK1,31. Matchday,24
+DK1,32. Matchday,24
+DK1,33. Matchday,24
+DK1,4. Matchday,76
+DK1,5. Matchday,76
+DK1,6. Matchday,76
+DK1,7. Matchday,76
+DK1,8. Matchday,76
+DK1,9. Matchday,76
+DKP,Final,12
+DKP,First Round,347
+DKP,Quarter-Finals,32
+DKP,Quarter-Finals 1st leg,16
+DKP,Quarter-Finals 2nd leg,16
+DKP,Round of 16,96
+DKP,Second Round,257
+DKP,Semi-Finals,8
+DKP,Semi-Finals 1st Leg,16
+DKP,Semi-Finals 2nd Leg,16
+DKP,Third Round,184
+ECLQ,3rd round 1st leg,96
+ECLQ,3rd round 2nd leg,96
+ECLQ,First Round 1st leg,94
+ECLQ,First Round 2nd leg,94
+ECLQ,Qualifying Round 1st leg,66
+ECLQ,Qualifying Round 2nd leg,66
+ECLQ,Second Round 1st leg,160
+ECLQ,Second Round 2nd leg,160
+EL,Final,12
+EL,Group A,144
+EL,Group B,144
+EL,Group C,139
+EL,Group D,144
+EL,Group E,144
+EL,Group F,142
+EL,Group G,144
+EL,Group H,144
+EL,Quarter-Finals,4
+EL,Quarter-Finals 1st leg,44
+EL,Quarter-Finals 2nd leg,44
+EL,Round of 16,2
+EL,Second Round 1st leg,16
+EL,Second Round 2nd leg,16
+EL,Semi-Finals,2
+EL,Semi-Finals 1st Leg,22
+EL,Semi-Finals 2nd Leg,22
+EL,group I,108
+EL,group J,108
+EL,group K,108
+EL,group L,108
+EL,intermediate stage 1st leg,152
+EL,intermediate stage 2nd leg,152
+EL,last 16 1st leg,93
+EL,last 16 2nd leg,93
+ELQ,3rd round 1st leg,268
+ELQ,3rd round 2nd leg,268
+ELQ,4th round 1st leg,44
+ELQ,4th round 2nd leg,44
+ELQ,First Round,47
+ELQ,First Round 1st leg,357
+ELQ,First Round 2nd leg,356
+ELQ,Qualifying Round,20
+ELQ,Qualifying Round 1st leg,186
+ELQ,Qualifying Round 2nd leg,186
+ELQ,Second Round,46
+ELQ,Second Round 1st leg,311
+ELQ,Second Round 2nd leg,311
+ELQ,Third Round,35
+ELQ,intermediate stage,8
+ELQ,intermediate stage 1st leg,14
+ELQ,intermediate stage 2nd leg,14
+ES1,1. Matchday,120
+ES1,10. Matchday,120
+ES1,11. Matchday,120
+ES1,12. Matchday,120
+ES1,13. Matchday,120
+ES1,14. Matchday,120
+ES1,15. Matchday,120
+ES1,16. Matchday,120
+ES1,17. Matchday,120
+ES1,18. Matchday,120
+ES1,19. Matchday,120
+ES1,2. Matchday,120
+ES1,20. Matchday,120
+ES1,21. Matchday,120
+ES1,22. Matchday,120
+ES1,23. Matchday,120
+ES1,24. Matchday,120
+ES1,25. Matchday,120
+ES1,26. Matchday,120
+ES1,27. Matchday,120
+ES1,28. Matchday,120
+ES1,29. Matchday,120
+ES1,3. Matchday,120
+ES1,30. Matchday,120
+ES1,31. Matchday,120
+ES1,32. Matchday,120
+ES1,33. Matchday,120
+ES1,34. Matchday,120
+ES1,35. Matchday,120
+ES1,36. Matchday,120
+ES1,37. Matchday,120
+ES1,38. Matchday,120
+ES1,4. Matchday,120
+ES1,5. Matchday,120
+ES1,6. Matchday,120
+ES1,7. Matchday,120
+ES1,8. Matchday,120
+ES1,9. Matchday,120
+EURO,Final,4
+EURO,Group A,30
+EURO,Group B,30
+EURO,Group C,30
+EURO,Group D,30
+EURO,Group E,18
+EURO,Group F,18
+EURO,Quarter-Finals,16
+EURO,Round of 16,20
+EURO,Semi-Finals,8
+FAC,4th round deciders,37
+FAC,5th round deciders,6
+FAC,6th round deciders,5
+FAC,Fifth Round,96
+FAC,Final,12
+FAC,First Round,478
+FAC,First Round Replay,111
+FAC,Fourth Round,192
+FAC,Quarter-Finals,20
+FAC,Second Round,240
+FAC,Second Round Replay,56
+FAC,Semi-Finals,24
+FAC,Sixth Round,28
+FAC,Third Round,384
+FAC,Third Round Replay,80
+FIWC,Final,5
+FIWC,Group A,30
+FIWC,Group B,30
+FIWC,Group C,30
+FIWC,Group D,30
+FIWC,Group E,30
+FIWC,Group F,30
+FIWC,Group G,30
+FIWC,Group H,30
+FIWC,Quarter-Finals,20
+FIWC,Round of 16,40
+FIWC,Semi-Finals,10
+FIWC,Third Place Play-Off,5
+FR1,1. Matchday,119
+FR1,10. Matchday,119
+FR1,11. Matchday,119
+FR1,12. Matchday,119
+FR1,13. Matchday,119
+FR1,14. Matchday,119
+FR1,15. Matchday,119
+FR1,16. Matchday,119
+FR1,17. Matchday,119
+FR1,18. Matchday,119
+FR1,19. Matchday,119
+FR1,2. Matchday,119
+FR1,20. Matchday,119
+FR1,21. Matchday,119
+FR1,22. Matchday,119
+FR1,23. Matchday,119
+FR1,24. Matchday,119
+FR1,25. Matchday,119
+FR1,26. Matchday,119
+FR1,27. Matchday,119
+FR1,28. Matchday,118
+FR1,29. Matchday,109
+FR1,3. Matchday,119
+FR1,30. Matchday,109
+FR1,31. Matchday,109
+FR1,32. Matchday,109
+FR1,33. Matchday,109
+FR1,34. Matchday,109
+FR1,35. Matchday,100
+FR1,36. Matchday,100
+FR1,37. Matchday,100
+FR1,38. Matchday,100
+FR1,4. Matchday,119
+FR1,5. Matchday,119
+FR1,6. Matchday,119
+FR1,7. Matchday,119
+FR1,8. Matchday,119
+FR1,9. Matchday,119
+FRCH,Final,12
+GB1,1. Matchday,120
+GB1,10. Matchday,120
+GB1,11. Matchday,120
+GB1,12. Matchday,120
+GB1,13. Matchday,120
+GB1,14. Matchday,120
+GB1,15. Matchday,120
+GB1,16. Matchday,120
+GB1,17. Matchday,120
+GB1,18. Matchday,120
+GB1,19. Matchday,120
+GB1,2. Matchday,120
+GB1,20. Matchday,120
+GB1,21. Matchday,120
+GB1,22. Matchday,120
+GB1,23. Matchday,120
+GB1,24. Matchday,120
+GB1,25. Matchday,120
+GB1,26. Matchday,120
+GB1,27. Matchday,120
+GB1,28. Matchday,120
+GB1,29. Matchday,120
+GB1,3. Matchday,120
+GB1,30. Matchday,120
+GB1,31. Matchday,120
+GB1,32. Matchday,120
+GB1,33. Matchday,120
+GB1,34. Matchday,120
+GB1,35. Matchday,120
+GB1,36. Matchday,120
+GB1,37. Matchday,120
+GB1,38. Matchday,120
+GB1,4. Matchday,120
+GB1,5. Matchday,120
+GB1,6. Matchday,120
+GB1,7. Matchday,120
+GB1,8. Matchday,120
+GB1,9. Matchday,120
+GBCS,Final,12
+GR1,1. Matchday,93
+GR1,10. Matchday,93
+GR1,11. Matchday,93
+GR1,12. Matchday,93
+GR1,13. Matchday,93
+GR1,14. Matchday,93
+GR1,15. Matchday,93
+GR1,16. Matchday,93
+GR1,17. Matchday,93
+GR1,18. Matchday,93
+GR1,19. Matchday,93
+GR1,2. Matchday,93
+GR1,20. Matchday,93
+GR1,21. Matchday,93
+GR1,22. Matchday,93
+GR1,23. Matchday,93
+GR1,24. Matchday,93
+GR1,25. Matchday,93
+GR1,26. Matchday,93
+GR1,27. Matchday,58
+GR1,28. Matchday,58
+GR1,29. Matchday,58
+GR1,3. Matchday,93
+GR1,30. Matchday,58
+GR1,31. Matchday,18
+GR1,32. Matchday,18
+GR1,33. Matchday,18
+GR1,34. Matchday,17
+GR1,4. Matchday,93
+GR1,5. Matchday,93
+GR1,6. Matchday,93
+GR1,7. Matchday,93
+GR1,8. Matchday,93
+GR1,9. Matchday,93
+GRP,3rd round 1st leg,16
+GRP,3rd round 2nd leg,16
+GRP,5th round 1st leg,11
+GRP,5th round 2nd leg,11
+GRP,Fifth Round,31
+GRP,Final,12
+GRP,First Round,155
+GRP,First Round 1st leg,19
+GRP,First Round 2nd leg,19
+GRP,Fourth Round,37
+GRP,Group 1,30
+GRP,Group 2,30
+GRP,Group 3,30
+GRP,Group 4,30
+GRP,Group 5,30
+GRP,Group 6,30
+GRP,Group 7,30
+GRP,Group 8,30
+GRP,Quarter-Finals 1st leg,48
+GRP,Quarter-Finals 2nd leg,48
+GRP,Second Round,63
+GRP,Second Round 1st leg,16
+GRP,Second Round 2nd leg,16
+GRP,Semi-Finals 1st Leg,24
+GRP,Semi-Finals 2nd Leg,24
+GRP,Third Round,79
+GRP,last 16 1st leg,94
+GRP,last 16 2nd leg,94
+IT1,1. Matchday,120
+IT1,10. Matchday,120
+IT1,11. Matchday,120
+IT1,12. Matchday,120
+IT1,13. Matchday,120
+IT1,14. Matchday,120
+IT1,15. Matchday,120
+IT1,16. Matchday,120
+IT1,17. Matchday,120
+IT1,18. Matchday,120
+IT1,19. Matchday,120
+IT1,2. Matchday,120
+IT1,20. Matchday,120
+IT1,21. Matchday,120
+IT1,22. Matchday,120
+IT1,23. Matchday,120
+IT1,24. Matchday,120
+IT1,25. Matchday,120
+IT1,26. Matchday,120
+IT1,27. Matchday,120
+IT1,28. Matchday,120
+IT1,29. Matchday,120
+IT1,3. Matchday,120
+IT1,30. Matchday,120
+IT1,31. Matchday,120
+IT1,32. Matchday,120
+IT1,33. Matchday,120
+IT1,34. Matchday,120
+IT1,35. Matchday,120
+IT1,36. Matchday,120
+IT1,37. Matchday,120
+IT1,38. Matchday,120
+IT1,4. Matchday,120
+IT1,5. Matchday,120
+IT1,6. Matchday,120
+IT1,7. Matchday,120
+IT1,8. Matchday,120
+IT1,9. Matchday,120
+KLUB,5th place match,10
+KLUB,Final,12
+KLUB,First Round,8
+KLUB,Qualifying Round,3
+KLUB,Quarter-Finals,10
+KLUB,Second Round,14
+KLUB,Semi-Finals,24
+KLUB,Third Place Play-Off,12
+L1,1. Matchday,108
+L1,10. Matchday,108
+L1,11. Matchday,108
+L1,12. Matchday,108
+L1,13. Matchday,108
+L1,14. Matchday,108
+L1,15. Matchday,108
+L1,16. Matchday,108
+L1,17. Matchday,108
+L1,18. Matchday,108
+L1,19. Matchday,108
+L1,2. Matchday,108
+L1,20. Matchday,108
+L1,21. Matchday,108
+L1,22. Matchday,108
+L1,23. Matchday,108
+L1,24. Matchday,108
+L1,25. Matchday,108
+L1,26. Matchday,108
+L1,27. Matchday,108
+L1,28. Matchday,108
+L1,29. Matchday,108
+L1,3. Matchday,108
+L1,30. Matchday,108
+L1,31. Matchday,108
+L1,32. Matchday,108
+L1,33. Matchday,108
+L1,34. Matchday,108
+L1,4. Matchday,108
+L1,5. Matchday,108
+L1,6. Matchday,108
+L1,7. Matchday,108
+L1,8. Matchday,108
+L1,9. Matchday,108
+NL1,1. Matchday,108
+NL1,10. Matchday,108
+NL1,11. Matchday,108
+NL1,12. Matchday,108
+NL1,13. Matchday,108
+NL1,14. Matchday,108
+NL1,15. Matchday,108
+NL1,16. Matchday,108
+NL1,17. Matchday,108
+NL1,18. Matchday,108
+NL1,19. Matchday,108
+NL1,2. Matchday,108
+NL1,20. Matchday,108
+NL1,21. Matchday,108
+NL1,22. Matchday,106
+NL1,23. Matchday,108
+NL1,24. Matchday,108
+NL1,25. Matchday,108
+NL1,26. Matchday,108
+NL1,27. Matchday,99
+NL1,28. Matchday,99
+NL1,29. Matchday,99
+NL1,3. Matchday,108
+NL1,30. Matchday,99
+NL1,31. Matchday,99
+NL1,32. Matchday,99
+NL1,33. Matchday,99
+NL1,34. Matchday,99
+NL1,4. Matchday,108
+NL1,5. Matchday,108
+NL1,6. Matchday,108
+NL1,7. Matchday,108
+NL1,8. Matchday,108
+NL1,9. Matchday,108
+NLP,2.Vorrunde,137
+NLP,Final,11
+NLP,First Preliminary Round,118
+NLP,First Round,281
+NLP,Quarter-Finals,48
+NLP,Round of 16,88
+NLP,Second Round,246
+NLP,Semi-Finals,24
+NLP,Third Round,72
+NLP,|,24
+NLSC,Final,11
+PO1,1. Matchday,106
+PO1,10. Matchday,106
+PO1,11. Matchday,106
+PO1,12. Matchday,106
+PO1,13. Matchday,106
+PO1,14. Matchday,106
+PO1,15. Matchday,106
+PO1,16. Matchday,106
+PO1,17. Matchday,106
+PO1,18. Matchday,106
+PO1,19. Matchday,106
+PO1,2. Matchday,106
+PO1,20. Matchday,106
+PO1,21. Matchday,106
+PO1,22. Matchday,106
+PO1,23. Matchday,106
+PO1,24. Matchday,106
+PO1,25. Matchday,106
+PO1,26. Matchday,106
+PO1,27. Matchday,106
+PO1,28. Matchday,106
+PO1,29. Matchday,106
+PO1,3. Matchday,106
+PO1,30. Matchday,106
+PO1,31. Matchday,90
+PO1,32. Matchday,90
+PO1,33. Matchday,90
+PO1,34. Matchday,90
+PO1,4. Matchday,106
+PO1,5. Matchday,106
+PO1,6. Matchday,106
+PO1,7. Matchday,106
+PO1,8. Matchday,106
+PO1,9. Matchday,106
+POCP,Final,12
+POCP,First Round,63
+POCP,Group 1,17
+POCP,Group 2,17
+POCP,Group 3,21
+POCP,Group 4,22
+POCP,Group A,60
+POCP,Group B,60
+POCP,Group C,64
+POCP,Group D,68
+POCP,Group E,6
+POCP,Group F,6
+POCP,Group G,10
+POCP,Group H,10
+POCP,Quarter-Finals,4
+POCP,Second Round,72
+POCP,Second Round 1st leg,8
+POCP,Second Round 2nd leg,8
+POCP,Semi-Finals,24
+POCP,intermediate stage 1st leg,16
+POCP,intermediate stage 2nd leg,16
+POCP,quarter-finals deciders,4
+POSU,Final,12
+RU1,1. Matchday,96
+RU1,10. Matchday,96
+RU1,11. Matchday,96
+RU1,12. Matchday,96
+RU1,13. Matchday,96
+RU1,14. Matchday,96
+RU1,15. Matchday,96
+RU1,16. Matchday,96
+RU1,17. Matchday,96
+RU1,18. Matchday,96
+RU1,19. Matchday,96
+RU1,2. Matchday,96
+RU1,20. Matchday,96
+RU1,21. Matchday,96
+RU1,22. Matchday,96
+RU1,23. Matchday,96
+RU1,24. Matchday,96
+RU1,25. Matchday,96
+RU1,26. Matchday,96
+RU1,27. Matchday,96
+RU1,28. Matchday,96
+RU1,29. Matchday,96
+RU1,3. Matchday,96
+RU1,30. Matchday,96
+RU1,4. Matchday,96
+RU1,5. Matchday,96
+RU1,6. Matchday,96
+RU1,7. Matchday,96
+RU1,8. Matchday,96
+RU1,9. Matchday,96
+RUP,Fifth Round,144
+RUP,Final,12
+RUP,First Round,179
+RUP,Fourth Round,159
+RUP,Group 1,6
+RUP,Group 10,6
+RUP,Group 11,3
+RUP,Group 2,6
+RUP,Group 3,6
+RUP,Group 4,6
+RUP,Group 5,6
+RUP,Group 6,6
+RUP,Group 7,6
+RUP,Group 8,6
+RUP,Group A,24
+RUP,Group B,24
+RUP,Group C,24
+RUP,Group D,24
+RUP,Quarter-Finals,40
+RUP,Quarter-Finals 1st leg,8
+RUP,Quarter-Finals 2nd leg,8
+RUP,Round of 16,72
+RUP,Round of 16 Replay,8
+RUP,Second Round,292
+RUP,Semi-Finals,18
+RUP,Semi-Finals 1st Leg,4
+RUP,Semi-Finals 2nd Leg,4
+RUP,Sixth Round,16
+RUP,Third Round,177
+RUP,Third Round Replay,2
+RUP,group 9,6
+RUP,last 16 1st leg,8
+RUP,last 16 2nd leg,8
+RUP,quarter-finals deciders,6
+RUP,semi-finals deciders,3
+RUSS,Final,12
+SC1,1. Matchday,72
+SC1,10. Matchday,72
+SC1,11. Matchday,72
+SC1,12. Matchday,71
+SC1,13. Matchday,72
+SC1,14. Matchday,72
+SC1,15. Matchday,72
+SC1,16. Matchday,72
+SC1,17. Matchday,72
+SC1,18. Matchday,72
+SC1,19. Matchday,72
+SC1,2. Matchday,72
+SC1,20. Matchday,72
+SC1,21. Matchday,72
+SC1,22. Matchday,72
+SC1,23. Matchday,72
+SC1,24. Matchday,72
+SC1,25. Matchday,72
+SC1,26. Matchday,72
+SC1,27. Matchday,72
+SC1,28. Matchday,72
+SC1,29. Matchday,72
+SC1,3. Matchday,72
+SC1,30. Matchday,72
+SC1,31. Matchday,66
+SC1,32. Matchday,66
+SC1,33. Matchday,66
+SC1,34. Matchday,30
+SC1,35. Matchday,30
+SC1,36. Matchday,30
+SC1,37. Matchday,30
+SC1,38. Matchday,30
+SC1,4. Matchday,72
+SC1,5. Matchday,72
+SC1,6. Matchday,72
+SC1,7. Matchday,72
+SC1,8. Matchday,72
+SC1,9. Matchday,72
+SCI,Final,12
+SCI,Semi-Finals,2
+SFA,2.Vorrunde,28
+SFA,4th round deciders,23
+SFA,Fifth Round,8
+SFA,Final,12
+SFA,First Preliminary Round,7
+SFA,First Round,182
+SFA,First Round Replay,17
+SFA,Fourth Round,176
+SFA,Qualifying Round,43
+SFA,Quarter-Finals,48
+SFA,Round of 16,88
+SFA,Round of 16 Replay,12
+SFA,Second Round,194
+SFA,Second Round Replay,30
+SFA,Semi-Finals,24
+SFA,Third Round,201
+SFA,Third Round Replay,33
+SFA,intermediate stage,8
+SFA,intermediate stage deciders,1
+SFA,qualification round deciders,17
+SFA,quarter-finals deciders,6
+SUC,Final,6
+SUC,Semi-Finals,10
+SUC,final 1st leg,6
+SUC,final 2nd leg,6
+TR1,1. Matchday,111
+TR1,10. Matchday,111
+TR1,11. Matchday,111
+TR1,12. Matchday,111
+TR1,13. Matchday,111
+TR1,14. Matchday,111
+TR1,15. Matchday,111
+TR1,16. Matchday,111
+TR1,17. Matchday,111
+TR1,18. Matchday,111
+TR1,19. Matchday,111
+TR1,2. Matchday,111
+TR1,20. Matchday,111
+TR1,21. Matchday,111
+TR1,22. Matchday,111
+TR1,23. Matchday,111
+TR1,24. Matchday,111
+TR1,25. Matchday,111
+TR1,26. Matchday,111
+TR1,27. Matchday,111
+TR1,28. Matchday,111
+TR1,29. Matchday,111
+TR1,3. Matchday,111
+TR1,30. Matchday,111
+TR1,31. Matchday,111
+TR1,32. Matchday,111
+TR1,33. Matchday,111
+TR1,34. Matchday,111
+TR1,35. Matchday,39
+TR1,36. Matchday,39
+TR1,37. Matchday,39
+TR1,38. Matchday,39
+TR1,39. Matchday,10
+TR1,4. Matchday,111
+TR1,40. Matchday,10
+TR1,41. Matchday,10
+TR1,42. Matchday,10
+TR1,5. Matchday,111
+TR1,6. Matchday,111
+TR1,7. Matchday,111
+TR1,8. Matchday,111
+TR1,9. Matchday,111
+UCOL,Final,3
+UCOL,Group A,36
+UCOL,Group B,36
+UCOL,Group C,36
+UCOL,Group D,36
+UCOL,Group E,36
+UCOL,Group F,36
+UCOL,Group G,36
+UCOL,Group H,36
+UCOL,Quarter-Finals 1st leg,12
+UCOL,Quarter-Finals 2nd leg,12
+UCOL,Semi-Finals 1st Leg,6
+UCOL,Semi-Finals 2nd Leg,6
+UCOL,intermediate stage 1st leg,24
+UCOL,intermediate stage 2nd leg,24
+UCOL,last 16 1st leg,24
+UCOL,last 16 2nd leg,24
+UKR1,1. Matchday,85
+UKR1,10. Matchday,85
+UKR1,11. Matchday,84
+UKR1,12. Matchday,85
+UKR1,13. Matchday,85
+UKR1,14. Matchday,85
+UKR1,15. Matchday,84
+UKR1,16. Matchday,84
+UKR1,17. Matchday,84
+UKR1,18. Matchday,84
+UKR1,19. Matchday,76
+UKR1,2. Matchday,85
+UKR1,20. Matchday,76
+UKR1,21. Matchday,76
+UKR1,22. Matchday,76
+UKR1,23. Matchday,58
+UKR1,24. Matchday,58
+UKR1,25. Matchday,58
+UKR1,26. Matchday,57
+UKR1,27. Matchday,37
+UKR1,28. Matchday,37
+UKR1,29. Matchday,37
+UKR1,3. Matchday,85
+UKR1,30. Matchday,37
+UKR1,31. Matchday,6
+UKR1,32. Matchday,6
+UKR1,4. Matchday,85
+UKR1,5. Matchday,85
+UKR1,6. Matchday,85
+UKR1,7. Matchday,85
+UKR1,8. Matchday,85
+UKR1,9. Matchday,85
+UKRP,Final,10
+UKRP,First Preliminary Round,8
+UKRP,First Round,87
+UKRP,Fourth Round,19
+UKRP,Quarter-Finals,32
+UKRP,Quarter-Finals 1st leg,8
+UKRP,Quarter-Finals 2nd leg,8
+UKRP,Round of 16,70
+UKRP,Second Round,165
+UKRP,Semi-Finals,16
+UKRP,Semi-Finals 1st Leg,4
+UKRP,Semi-Finals 2nd Leg,4
+UKRP,Third Round,102
+UKRP,last 16 1st leg,16
+UKRP,last 16 2nd leg,16
+UKRS,Final,9
+UKRS,final decider,1
+USC,Final,12

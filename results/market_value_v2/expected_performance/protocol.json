@@ -1,0 +1,43 @@
+{
+  "folds": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "windows": [
+    90,
+    365
+  ],
+  "minimum_match_and_tm_minute_coverage": 0.9,
+  "xg_features": [
+    "us_xg_90d",
+    "us_xg_per90_90d",
+    "us_goals_minus_xg_90d",
+    "us_xg_365d",
+    "us_xg_per90_365d",
+    "us_goals_minus_xg_365d"
+  ],
+  "xa_features": [
+    "us_xa_90d",
+    "us_xa_per90_90d",
+    "us_assists_minus_xa_90d",
+    "us_xa_365d",
+    "us_xa_per90_365d",
+    "us_assists_minus_xa_365d"
+  ],
+  "reference_features": [
+    "form_appearances_90d",
+    "form_minutes_90d",
+    "form_goals_90d",
+    "form_assists_90d",
+    "form_goals_per90_90d",
+    "form_assists_per90_90d"
+  ],
+  "cohort": "prior valuation + Opta available + eligible Understat annual and recent windows; same cohort and HGB configuration for every model",
+  "empty_90d": "metrics undefined; allowed if annual coverage passes",
+  "unmatched": "not counted as zero; totals are observed matched sums",
+  "identity": "retrospective; provider historical model vintage not verified",
+  "test_used": false,
+  "deployment_model_saved": false
+}

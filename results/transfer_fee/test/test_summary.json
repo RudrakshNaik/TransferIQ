@@ -1,0 +1,13 @@
+{
+  "winner": "MedianFeeToValueRatio",
+  "test_rows": 120,
+  "unique_players": 120,
+  "mae_reduction_eur_m": 0.2438148148148149,
+  "relative_reduction_pct": 2.905237746907145,
+  "player_cluster_bootstrap_95_interval_eur_m": [
+    -0.09150787037037017,
+    0.5987549768518515
+  ],
+  "target": "positive reported fee, transaction type unverified",
+  "no_refitting": true
+}

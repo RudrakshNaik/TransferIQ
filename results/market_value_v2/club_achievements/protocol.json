@@ -1,0 +1,77 @@
+{
+  "folds": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "club_performance_features": [
+    "club_ucl_appearances_365d",
+    "club_ucl_minutes_365d",
+    "club_ucl_goals_365d",
+    "club_ucl_assists_365d",
+    "club_uel_appearances_365d",
+    "club_uel_minutes_365d",
+    "club_uel_goals_365d",
+    "club_uel_assists_365d",
+    "club_other_leagues_appearances_365d",
+    "club_other_leagues_minutes_365d",
+    "club_other_leagues_goals_365d",
+    "club_other_leagues_assists_365d",
+    "club_domestic_cups_appearances_365d",
+    "club_domestic_cups_minutes_365d",
+    "club_domestic_cups_goals_365d",
+    "club_domestic_cups_assists_365d"
+  ],
+  "title_features": [
+    "epl_winning_campaigns_recorded",
+    "epl_winning_campaigns_365d",
+    "ucl_winning_campaigns_recorded",
+    "ucl_winning_campaigns_365d"
+  ],
+  "competitions": {
+    "ucl": [
+      "CL"
+    ],
+    "uel": [
+      "EL"
+    ],
+    "other_leagues": [
+      "BE1",
+      "DK1",
+      "ES1",
+      "FR1",
+      "GR1",
+      "IT1",
+      "L1",
+      "NL1",
+      "PO1",
+      "RU1",
+      "SC1",
+      "TR1",
+      "UKR1"
+    ],
+    "domestic_cups": [
+      "CDR",
+      "CIT",
+      "DFB",
+      "DKP",
+      "FAC",
+      "GRP",
+      "NLP",
+      "RUP",
+      "SFA",
+      "UKRP"
+    ]
+  },
+  "title_scope": "EPL and UCL 2012/13\u20132023/24; at least one recorded positive-minute appearance on winning club in edition; not individual medals",
+  "cutoffs": "strictly before valuation; titles available after final league matchday or UCL final",
+  "missing": "zero recorded appearances not proof of no participation outside archive; unknown events retained",
+  "international_features": false,
+  "test_used": false,
+  "deployment_model_saved": false,
+  "sources": [
+    "https://www.premierleague.com/en/news/58905/premier-league-explained",
+    "https://www.uefa.com/uefachampionsleague/news/0275-15407684c988-5b733e851bf5-1000--champions-league-winning-coaches-carlo-ancelotti-leads-the-way-luis-enrique-fifth-to-scoop-three-titles/"
+  ]
+}

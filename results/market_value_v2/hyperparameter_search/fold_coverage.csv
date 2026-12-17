@@ -1,0 +1,9 @@
+season_start,cohort,train_rows,validation_rows
+2020,all_with_history,2436,1439
+2020,common_with_history,2217,1322
+2021,all_with_history,3875,988
+2021,common_with_history,3539,929
+2022,all_with_history,4863,1156
+2022,common_with_history,4468,1056
+2023,all_with_history,6019,1103
+2023,common_with_history,5524,1014

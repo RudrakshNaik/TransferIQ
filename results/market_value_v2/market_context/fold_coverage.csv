@@ -1,0 +1,5 @@
+season_start,train_rows,validation_rows,validation_peers_90d_available,validation_peers_365d_available,train_peers_90d_available,train_peers_365d_available
+2020,2217,1322,853,1322,1235,2150
+2021,3539,929,808,929,2088,3472
+2022,4468,1056,398,1056,2896,4401
+2023,5524,1014,934,1014,3294,5457

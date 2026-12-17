@@ -1,0 +1,3 @@
+stat,matched_train_era_rows,null_opta_rows,tm_zero_when_opta_null_pct,agreement_after_null_to_zero_pct
+goals,67264,61493,100.0,100.0
+assists,67264,62970,99.47117675083373,99.4291151284491

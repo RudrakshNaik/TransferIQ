@@ -1,0 +1,25 @@
+competition_id,season,winner_name,winner_club_id,completion_date,source,status,fixture_rows
+GB1,2012,Manchester United,985,2013-05-19,https://www.premierleague.com/en/news/58905/premier-league-explained,ok,380
+GB1,2013,Manchester City,281,2014-05-11,https://www.premierleague.com/en/news/58905/premier-league-explained,ok,380
+GB1,2014,Chelsea,631,2015-05-24,https://www.premierleague.com/en/news/58905/premier-league-explained,ok,380
+GB1,2015,Leicester City,1003,2016-05-17,https://www.premierleague.com/en/news/58905/premier-league-explained,ok,380
+GB1,2016,Chelsea,631,2017-05-21,https://www.premierleague.com/en/news/58905/premier-league-explained,ok,380
+GB1,2017,Manchester City,281,2018-05-13,https://www.premierleague.com/en/news/58905/premier-league-explained,ok,380
+GB1,2018,Manchester City,281,2019-05-12,https://www.premierleague.com/en/news/58905/premier-league-explained,ok,380
+GB1,2019,Liverpool,31,2020-07-26,https://www.premierleague.com/en/news/58905/premier-league-explained,ok,380
+GB1,2020,Manchester City,281,2021-05-23,https://www.premierleague.com/en/news/58905/premier-league-explained,ok,380
+GB1,2021,Manchester City,281,2022-05-22,https://www.premierleague.com/en/news/58905/premier-league-explained,ok,380
+GB1,2022,Manchester City,281,2023-05-28,https://www.premierleague.com/en/news/58905/premier-league-explained,ok,380
+GB1,2023,Manchester City,281,2024-05-19,https://www.premierleague.com/en/news/58905/premier-league-explained,ok,380
+CL,2012,Bayern Munich,27,2013-05-25,https://www.uefa.com/uefachampionsleague/news/0275-15407684c988-5b733e851bf5-1000--champions-league-winning-coaches-carlo-ancelotti-leads-the-way-luis-enrique-fifth-to-scoop-three-titles/,ok,125
+CL,2013,Real Madrid,418,2014-05-24,https://www.uefa.com/uefachampionsleague/news/0275-15407684c988-5b733e851bf5-1000--champions-league-winning-coaches-carlo-ancelotti-leads-the-way-luis-enrique-fifth-to-scoop-three-titles/,ok,125
+CL,2014,Barcelona,131,2015-06-06,https://www.uefa.com/uefachampionsleague/news/0275-15407684c988-5b733e851bf5-1000--champions-league-winning-coaches-carlo-ancelotti-leads-the-way-luis-enrique-fifth-to-scoop-three-titles/,ok,125
+CL,2015,Real Madrid,418,2016-05-28,https://www.uefa.com/uefachampionsleague/news/0275-15407684c988-5b733e851bf5-1000--champions-league-winning-coaches-carlo-ancelotti-leads-the-way-luis-enrique-fifth-to-scoop-three-titles/,ok,125
+CL,2016,Real Madrid,418,2017-06-03,https://www.uefa.com/uefachampionsleague/news/0275-15407684c988-5b733e851bf5-1000--champions-league-winning-coaches-carlo-ancelotti-leads-the-way-luis-enrique-fifth-to-scoop-three-titles/,ok,125
+CL,2017,Real Madrid,418,2018-05-26,https://www.uefa.com/uefachampionsleague/news/0275-15407684c988-5b733e851bf5-1000--champions-league-winning-coaches-carlo-ancelotti-leads-the-way-luis-enrique-fifth-to-scoop-three-titles/,ok,125
+CL,2018,Liverpool,31,2019-06-01,https://www.uefa.com/uefachampionsleague/news/0275-15407684c988-5b733e851bf5-1000--champions-league-winning-coaches-carlo-ancelotti-leads-the-way-luis-enrique-fifth-to-scoop-three-titles/,ok,125
+CL,2019,Bayern Munich,27,2020-08-23,https://www.uefa.com/uefachampionsleague/news/0275-15407684c988-5b733e851bf5-1000--champions-league-winning-coaches-carlo-ancelotti-leads-the-way-luis-enrique-fifth-to-scoop-three-titles/,ok,119
+CL,2020,Chelsea,631,2021-05-29,https://www.uefa.com/uefachampionsleague/news/0275-15407684c988-5b733e851bf5-1000--champions-league-winning-coaches-carlo-ancelotti-leads-the-way-luis-enrique-fifth-to-scoop-three-titles/,ok,125
+CL,2021,Real Madrid,418,2022-05-28,https://www.uefa.com/uefachampionsleague/news/0275-15407684c988-5b733e851bf5-1000--champions-league-winning-coaches-carlo-ancelotti-leads-the-way-luis-enrique-fifth-to-scoop-three-titles/,ok,125
+CL,2022,Manchester City,281,2023-06-10,https://www.uefa.com/uefachampionsleague/news/0275-15407684c988-5b733e851bf5-1000--champions-league-winning-coaches-carlo-ancelotti-leads-the-way-luis-enrique-fifth-to-scoop-three-titles/,ok,125
+CL,2023,Real Madrid,418,2024-06-01,https://www.uefa.com/uefachampionsleague/news/0275-15407684c988-5b733e851bf5-1000--champions-league-winning-coaches-carlo-ancelotti-leads-the-way-luis-enrique-fifth-to-scoop-three-titles/,ok,125

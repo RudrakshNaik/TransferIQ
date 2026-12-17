@@ -1,0 +1,3 @@
+import {useState} from 'react';
+const portraits=import.meta.glob<string>('./portraits/*.{webp,png,jpg,jpeg}',{eager:true,query:'?url',import:'default'});
+export function Avatar({name,id,large=false}:{name:string;id?:string;large?:boolean}){const [failed,setFailed]=useState<string|null>(null);const initials=name.trim().split(/\s+/).slice(0,2).map(x=>x[0]?.toUpperCase()).join('');const photo=id?Object.entries(portraits).find(([path])=>path.split('/').pop()?.split('.')[0]===id)?.[1]:undefined;return <div className={'avatar'+(large?' avatar-large':'')} aria-hidden="true">{photo&&failed!==photo?<img src={photo} alt="" onError={()=>setFailed(photo)} loading="lazy"/>:initials}</div>}

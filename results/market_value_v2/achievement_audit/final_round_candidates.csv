@@ -1,0 +1,301 @@
+game_id,competition_id,season,round,date,home_club_id,away_club_id,home_club_goals,away_club_goals,home_club_name,away_club_name,aggregate,competition_type
+1030710,FIWC,2009,Final,2010-07-11,3379,3375,0,1,Netherlands,Spain,0:1,national_team_competition
+2211607,NLSC,2012,Final,2012-08-05,383,610,4,2,PSV Eindhoven,Ajax Amsterdam,4:2,other
+2218677,SCI,2012,Final,2012-08-11,506,6195,4,2,Juventus FC,SSC Napoli,4:2,other
+2219794,BESC,2012,Final,2012-07-22,58,498,3,2,RSC Anderlecht,KSC Lokeren (- 2020),3:2,other
+2219795,USC,2012,Final,2012-08-31,631,13,1,4,Chelsea FC,Atlético de Madrid,1:4,international_cup
+2229332,DFL,2012,Final,2012-08-12,27,16,2,1,Bayern Munich,Borussia Dortmund,2:1,other
+2232817,EURO,2011,Final,2012-07-01,3375,3376,4,0,Spain,Italy,4:0,national_team_competition
+2234404,UKRS,2012,Final,2012-07-09,2783,660,0,2,Metalurg Donetsk (- 2015),FC Shakhtar Donetsk,0:2,
+2236593,GBCS,2012,Final,2012-08-12,631,281,2,3,Chelsea FC,Manchester City,2:3,other
+2244655,FRCH,2012,Final,2012-07-28,969,1041,4,6,Montpellier HSC,Olympique Lyon,4:6,other
+2245041,RUSS,2012,Final,2012-07-14,964,2698,0,2,AO FK Zenit Sankt-Peterburg,FC Rubin Kazan,0:2,other
+2252846,POSU,2012,Final,2012-08-11,720,2990,1,0,FC Porto,Académica Coimbra,1:0,other
+2283453,KLUB,2012,Final,2012-12-16,199,631,1,0,Sport Club Corinthians Paulista,Chelsea FC,1:0,
+2299197,NLP,2012,Final,2013-05-09,383,1090,1,2,PSV Eindhoven,AZ Alkmaar,1:2,domestic_cup
+2299544,CDR,2012,Final,2013-05-17,13,418,2,1,Atlético de Madrid,Real Madrid,2:1,domestic_cup
+2312294,POCP,2012,Final,2013-04-13,1075,720,1,0,SC Braga,FC Porto,1:0,
+2312295,FAC,2012,Final,2013-05-11,1071,281,1,0,Wigan Athletic,Manchester City,1:0,domestic_cup
+2312506,DFB,2012,Final,2013-06-01,27,79,3,2,Bayern Munich,VfB Stuttgart,3:2,domestic_cup
+2312718,CIT,2012,Final,2013-05-26,12,398,0,1,Associazione Sportiva Roma,Società Sportiva Lazio S.p.A.,0:1,domestic_cup
+2312719,DKP,2012,Final,2013-05-09,5724,3426,0,1,Randers FC,Esbjerg fB,0:1,domestic_cup
+2314690,CL,2012,Final,2013-05-25,16,27,1,2,Borussia Dortmund,Bayern Munich,1:2,international_cup
+2315095,EL,2012,Final,2013-05-15,294,631,1,2,SL Benfica,Chelsea FC,1:2,other
+2315624,RUP,2012,Final,2013-06-01,2700,2410,4,5,Anzhi Makhachkala ( -2022),PFK CSKA Moskva,4:5,domestic_cup
+2315638,UKRP,2012,Final,2013-05-22,660,6992,3,0,FC Shakhtar Donetsk,Chornomorets Odesa,3:0,domestic_cup
+2317258,NLSC,2013,Final,2013-07-27,1090,610,2,3,AZ Alkmaar,Ajax Amsterdam,2:3,other
+2317364,GRP,2012,Final,2013-05-11,6676,683,1,3,A.G.S Asteras Tripolis,Olympiakos Syndesmos Filathlon Peiraios,1:3,domestic_cup
+2317768,SFA,2012,Final,2013-05-26,903,371,0,3,Hibernian FC,Celtic FC,0:3,domestic_cup
+2322635,DFL,2013,Final,2013-07-27,16,27,4,2,Borussia Dortmund,Bayern Munich,4:2,other
+2323748,UKRS,2013,Final,2013-07-10,6992,660,1,3,Chornomorets Odesa,FC Shakhtar Donetsk,1:3,
+2325544,SCI,2013,Final,2013-08-18,506,398,4,0,Juventus FC,Società Sportiva Lazio S.p.A.,4:0,other
+2343454,RUSS,2013,Final,2013-07-13,2410,964,3,0,PFK CSKA Moskva,AO FK Zenit Sankt-Peterburg,3:0,other
+2358182,FRCH,2013,Final,2013-08-03,583,40,2,1,Paris Saint-Germain,FC Girondins Bordeaux,2:1,other
+2358314,GBCS,2013,Final,2013-08-11,985,1071,2,0,Manchester United,Wigan Athletic,2:0,other
+2366616,USC,2013,Final,2013-08-30,27,631,7,6,Bayern Munich,Chelsea FC,7:6,international_cup
+2372267,POSU,2013,Final,2013-08-10,720,2420,3,0,FC Porto,Vitória Guimarães SC,3:0,other
+2385268,KLUB,2013,Final,2013-12-21,27,2068,2,0,Bayern Munich,Raja Club Athletic,2:0,
+2425887,CIT,2013,Final,2014-05-03,430,6195,1,3,ACF Fiorentina,SSC Napoli,1:3,domestic_cup
+2425890,CDR,2013,Final,2014-04-16,131,418,1,2,FC Barcelona,Real Madrid,1:2,domestic_cup
+2453203,SFA,2013,Final,2014-05-17,1519,2578,0,2,Dundee United FC,St. Johnstone FC,0:2,domestic_cup
+2453204,FAC,2013,Final,2014-05-17,11,3008,3,2,Arsenal FC,Hull City,3:2,domestic_cup
+2453761,DFB,2013,Final,2014-05-17,16,27,0,2,Borussia Dortmund,Bayern Munich,0:2,domestic_cup
+2454241,NLP,2013,Final,2014-04-20,1269,610,5,1,PEC Zwolle,Ajax Amsterdam,5:1,domestic_cup
+2455176,RUP,2013,Final,2014-05-08,16704,1083,5,6,FK Krasnodar,FK Rostov,5:6,domestic_cup
+2456285,GRP,2013,Final,2014-04-26,1091,265,1,4,Panthessalonikios Athlitikos Omilos Konstantinoupoliton,Panathinaikos Athlitikos Omilos,1:4,domestic_cup
+2456475,CL,2013,Final,2014-05-24,418,13,4,1,Real Madrid,Atlético de Madrid,4:1,international_cup
+2456992,EL,2013,Final,2014-05-14,368,294,4,2,Sevilla FC,SL Benfica,4:2,other
+2457003,POCP,2013,Final,2014-05-07,294,2425,2,0,SL Benfica,Rio Ave FC,2:0,
+2457642,NLSC,2014,Final,2014-08-03,1269,610,1,0,PEC Zwolle,Ajax Amsterdam,1:0,other
+2457732,UKRP,2013,Final,2014-05-15,338,660,2,1,Dynamo Kyiv,FC Shakhtar Donetsk,2:1,domestic_cup
+2457733,DKP,2013,Final,2014-05-15,1053,190,4,2,Aalborg BK,FC Copenhagen,4:2,domestic_cup
+2458528,UKRS,2014,Final,2014-07-22,660,338,2,0,FC Shakhtar Donetsk,Dynamo Kyiv,2:0,
+2458586,GBCS,2014,Final,2014-08-10,11,281,3,0,Arsenal FC,Manchester City,3:0,other
+2466308,FIWC,2013,Final,2014-07-13,3262,3437,1,0,Germany,Argentina,1:0,national_team_competition
+2470812,RUSS,2014,Final,2014-07-26,2410,1083,3,1,PFK CSKA Moskva,FK Rostov,3:1,other
+2473697,DFL,2014,Final,2014-08-13,16,27,2,0,Borussia Dortmund,Bayern Munich,2:0,other
+2483945,USC,2014,Final,2014-08-12,418,368,2,0,Real Madrid,Sevilla FC,2:0,international_cup
+2484243,SCI,2014,Final,2014-12-22,506,6195,7,8,Juventus FC,SSC Napoli,7:8,other
+2484338,POSU,2014,Final,2014-08-10,294,2425,3,2,SL Benfica,Rio Ave FC,3:2,other
+2502472,FRCH,2014,Final,2014-08-02,583,855,2,0,Paris Saint-Germain,EA Guingamp,2:0,other
+2518507,KLUB,2014,Final,2014-12-20,418,1775,2,0,Real Madrid,Club Atlético San Lorenzo de Almagro,2:0,
+2543981,CDR,2014,Final,2015-05-30,621,131,1,3,Athletic Bilbao,FC Barcelona,1:3,domestic_cup
+2551354,NLP,2014,Final,2015-05-03,1269,202,0,2,PEC Zwolle,FC Groningen,0:2,domestic_cup
+2551386,CIT,2014,Final,2015-05-20,398,506,1,2,Società Sportiva Lazio S.p.A.,Juventus FC,1:2,domestic_cup
+2558482,SFA,2014,Final,2015-05-30,2451,1191,2,1,Inverness Caledonian Thistle FC,Falkirk FC,2:1,domestic_cup
+2561173,GRP,2014,Final,2015-05-23,683,128,3,1,Olympiakos Syndesmos Filathlon Peiraios,AO Xanthi,3:1,domestic_cup
+2561228,FAC,2014,Final,2015-05-30,11,405,4,0,Arsenal FC,Aston Villa,4:0,domestic_cup
+2561320,DKP,2014,Final,2015-05-14,20100,190,2,3,FC Vestsjaelland,FC Copenhagen,2:3,domestic_cup
+2561745,DFB,2014,Final,2015-05-30,16,82,1,3,Borussia Dortmund,VfL Wolfsburg,1:3,domestic_cup
+2561805,POCP,2014,Final,2015-05-29,1301,294,1,2,CS Marítimo,SL Benfica,1:2,
+2567502,CL,2014,Final,2015-06-06,506,131,1,3,Juventus FC,FC Barcelona,1:3,international_cup
+2567511,EL,2014,Final,2015-05-27,339,368,2,3,Dnipro Dnipropetrovsk (-2020),Sevilla FC,2:3,other
+2569123,RUP,2014,Final,2015-05-21,932,2439,3,1,"Футбольный клуб ""Локомотив"" Москва",Kuban Krasnodar (-2018),3:1,domestic_cup
+2569175,UKRP,2014,Final,2015-06-04,338,660,5,4,Dynamo Kyiv,FC Shakhtar Donetsk,5:4,domestic_cup
+2576512,DFL,2015,Final,2015-08-01,82,27,6,5,VfL Wolfsburg,Bayern Munich,6:5,other
+2579615,UKRS,2015,Final,2015-07-14,338,660,0,2,Dynamo Kyiv,FC Shakhtar Donetsk,0:2,
+2586012,RUSS,2015,Final,2015-07-12,964,932,5,3,AO FK Zenit Sankt-Peterburg,"Футбольный клуб ""Локомотив"" Москва",5:3,other
+2587063,POSU,2015,Final,2015-08-09,294,336,0,1,SL Benfica,Sporting CP,0:1,other
+2590636,SCI,2015,Final,2015-08-08,506,398,2,0,Juventus FC,Società Sportiva Lazio S.p.A.,2:0,other
+2594063,NLSC,2015,Final,2015-08-02,202,383,0,3,FC Groningen,PSV Eindhoven,0:3,other
+2605728,GBCS,2015,Final,2015-08-02,11,631,1,0,Arsenal FC,Chelsea FC,1:0,other
+2605838,FRCH,2015,Final,2015-08-01,583,1041,2,0,Paris Saint-Germain,Olympique Lyon,2:0,other
+2611042,USC,2015,Final,2015-08-11,131,368,5,4,FC Barcelona,Sevilla FC,5:4,international_cup
+2638820,BESC,2013,Final,2013-07-21,58,1184,1,0,RSC Anderlecht,KRC Genk,1:0,other
+2639088,BESC,2014,Final,2014-07-20,58,498,2,1,RSC Anderlecht,KSC Lokeren (- 2020),2:1,other
+2639089,BESC,2015,Final,2015-07-16,157,2282,1,0,KAA Gent,Club Brugge KV,1:0,other
+2646884,KLUB,2015,Final,2015-12-20,209,131,0,3,Club Atlético River Plate,FC Barcelona,0:3,
+2666000,CDR,2015,Final,2016-05-22,131,368,2,0,FC Barcelona,Sevilla FC,2:0,domestic_cup
+2670079,CIT,2015,Final,2016-05-21,5,506,0,1,AC Milan,Juventus FC,0:1,domestic_cup
+2670621,NLP,2015,Final,2016-04-24,234,200,2,1,Feyenoord Rotterdam,FC Utrecht,2:1,domestic_cup
+2684201,DFB,2015,Final,2016-05-21,27,16,4,3,Bayern Munich,Borussia Dortmund,4:3,domestic_cup
+2684702,RUP,2015,Final,2016-05-02,2410,964,1,4,PFK CSKA Moskva,AO FK Zenit Sankt-Peterburg,1:4,domestic_cup
+2685092,DKP,2015,Final,2016-05-05,678,190,1,2,Aarhus GF,FC Copenhagen,1:2,domestic_cup
+2685107,FAC,2015,Final,2016-05-21,873,985,1,2,Crystal Palace,Manchester United,1:2,domestic_cup
+2688644,POCP,2015,Final,2016-05-20,1301,294,2,6,CS Marítimo,SL Benfica,2:6,
+2689316,GRP,2015,Final,2016-05-17,683,2441,1,2,Olympiakos Syndesmos Filathlon Peiraios,Athlitiki Enosi Konstantinoupoleos,1:2,domestic_cup
+2689335,EL,2015,Final,2016-05-18,31,368,1,3,Liverpool FC,Sevilla FC,1:3,other
+2690027,CL,2015,Final,2016-05-28,418,13,6,4,Real Madrid,Atlético de Madrid,6:4,international_cup
+2692765,UKRP,2015,Final,2016-05-21,10690,660,0,2,Zorya Lugansk,FC Shakhtar Donetsk,0:2,domestic_cup
+2693536,SFA,2015,Final,2016-05-21,124,903,2,3,Rangers FC,Hibernian FC,2:3,domestic_cup
+2696808,UKRS,2016,Final,2016-07-16,660,338,4,5,FC Shakhtar Donetsk,Dynamo Kyiv,4:5,
+2697210,POSU,2016,Final,2016-08-07,294,1075,3,0,SL Benfica,SC Braga,3:0,other
+2697911,NLSC,2016,Final,2016-07-31,234,383,0,1,Feyenoord Rotterdam,PSV Eindhoven,0:1,other
+2698559,FRCH,2016,Final,2016-08-06,583,1041,4,1,Paris Saint-Germain,Olympique Lyon,4:1,other
+2702100,DFL,2016,Final,2016-08-14,16,27,0,2,Borussia Dortmund,Bayern Munich,0:2,other
+2708453,SCI,2016,Final,2016-12-23,506,5,4,5,Juventus FC,AC Milan,4:5,other
+2711570,EURO,2015,Final,2016-07-10,3300,3377,1,0,Portugal,France,1:0,national_team_competition
+2715933,BESC,2016,Final,2016-07-23,2282,3057,2,1,Club Brugge KV,Standard Liège,2:1,other
+2719943,RUSS,2016,Final,2016-07-23,2410,964,0,1,PFK CSKA Moskva,AO FK Zenit Sankt-Peterburg,0:1,other
+2740103,GBCS,2016,Final,2016-08-07,1003,985,1,2,Leicester City,Manchester United,1:2,other
+2744093,USC,2016,Final,2016-08-09,418,368,3,2,Real Madrid,Sevilla FC,3:2,international_cup
+2806749,KLUB,2016,Final,2016-12-18,418,2241,4,2,Real Madrid,Kashima Antlers FC,4:2,
+2818083,POCP,2016,Final,2017-01-29,1075,979,0,1,SC Braga,Moreirense FC,0:1,
+2823374,CDR,2016,Final,2017-05-27,131,1108,3,1,FC Barcelona,Deportivo Alavés,3:1,domestic_cup
+2845364,CIT,2016,Final,2017-05-17,506,398,2,0,Juventus FC,Società Sportiva Lazio S.p.A.,2:0,domestic_cup
+2846744,RUP,2016,Final,2017-05-02,11127,932,0,2,Ural Yekaterinburg,"Футбольный клуб ""Локомотив"" Москва",0:2,domestic_cup
+2848683,NLP,2016,Final,2017-04-30,1090,499,0,2,AZ Alkmaar,Vitesse Arnhem,0:2,domestic_cup
+2849627,FAC,2016,Final,2017-05-27,11,631,2,1,Arsenal FC,Chelsea FC,2:1,domestic_cup
+2850642,DFB,2016,Final,2017-05-27,24,16,1,2,Eintracht Frankfurt,Borussia Dortmund,1:2,domestic_cup
+2851105,GRP,2016,Final,2017-05-06,1091,2441,2,1,Panthessalonikios Athlitikos Omilos Konstantinoupoliton,Athlitiki Enosi Konstantinoupoleos,2:1,domestic_cup
+2852403,DKP,2016,Final,2017-05-25,190,206,3,1,FC Copenhagen,Bröndby IF,3:1,domestic_cup
+2853591,CL,2016,Final,2017-06-03,506,418,1,4,Juventus FC,Real Madrid,1:4,international_cup
+2854014,EL,2016,Final,2017-05-24,610,985,0,2,Ajax Amsterdam,Manchester United,0:2,other
+2856405,UKRP,2016,Final,2017-05-17,660,338,1,0,FC Shakhtar Donetsk,Dynamo Kyiv,1:0,domestic_cup
+2860959,SFA,2016,Final,2017-05-27,371,370,2,1,Celtic FC,Aberdeen FC,2:1,domestic_cup
+2862155,DFL,2017,Final,2017-08-05,16,27,6,7,Borussia Dortmund,Bayern Munich,6:7,other
+2863335,POSU,2017,Final,2017-08-05,294,2420,3,1,SL Benfica,Vitória Guimarães SC,3:1,other
+2864902,SCI,2017,Final,2017-08-13,506,398,2,3,Juventus FC,Società Sportiva Lazio S.p.A.,2:3,other
+2864947,NLSC,2017,Final,2017-08-05,234,499,5,3,Feyenoord Rotterdam,Vitesse Arnhem,5:3,other
+2867682,BESC,2017,Final,2017-07-22,58,3508,2,1,RSC Anderlecht,Zulte Waregem,2:1,other
+2873209,RUSS,2017,Final,2017-07-14,232,932,2,1,FK Spartak Moskva,"Футбольный клуб ""Локомотив"" Москва",2:1,other
+2878403,USC,2017,Final,2017-08-08,418,985,2,1,Real Madrid,Manchester United,2:1,international_cup
+2882513,UKRS,2017,Final,2017-07-15,660,338,2,0,FC Shakhtar Donetsk,Dynamo Kyiv,2:0,
+2887421,GBCS,2017,Final,2017-08-06,11,631,5,2,Arsenal FC,Chelsea FC,5:2,other
+2901150,FRCH,2017,Final,2017-07-29,162,583,1,2,AS Monaco,Paris Saint-Germain,1:2,other
+2982738,KLUB,2017,Final,2017-12-16,418,210,1,0,Real Madrid,Grêmio Foot-Ball Porto Alegrense,1:0,
+2992798,POCP,2017,Final,2018-01-27,1085,336,5,6,Vitória Setúbal FC,Sporting CP,5:6,
+3000614,CDR,2017,Final,2018-04-21,368,131,0,5,Sevilla FC,FC Barcelona,0:5,domestic_cup
+3011942,NLP,2017,Final,2018-04-22,1090,234,0,3,AZ Alkmaar,Feyenoord Rotterdam,0:3,domestic_cup
+3011975,CIT,2017,Final,2018-05-09,506,5,4,0,Juventus FC,AC Milan,4:0,domestic_cup
+3034018,RUP,2017,Final,2018-05-09,40426,11122,2,1,FC Tosno (-2018),Avangard Kursk,2:1,domestic_cup
+3034033,DFB,2017,Final,2018-05-19,27,24,1,3,Bayern Munich,Eintracht Frankfurt,1:3,domestic_cup
+3034155,UKRP,2017,Final,2018-05-09,338,660,0,2,Dynamo Kyiv,FC Shakhtar Donetsk,0:2,domestic_cup
+3035115,GRP,2017,Final,2018-05-12,2441,1091,0,2,Athlitiki Enosi Konstantinoupoleos,Panthessalonikios Athlitikos Omilos Konstantinoupoliton,0:2,domestic_cup
+3035722,FAC,2017,Final,2018-05-19,631,985,1,0,Chelsea FC,Manchester United,1:0,domestic_cup
+3038747,CL,2017,Final,2018-05-26,418,31,3,1,Real Madrid,Liverpool FC,3:1,international_cup
+3038918,EL,2017,Final,2018-05-16,244,13,0,3,Olympique Marseille,Atlético de Madrid,0:3,other
+3040104,SUC,2018,Final,2018-08-12,131,368,2,1,FC Barcelona,Sevilla FC,2:1,other
+3040205,DKP,2017,Final,2018-05-10,206,1177,3,1,Bröndby IF,Silkeborg IF,3:1,domestic_cup
+3040255,RUSS,2018,Final,2018-07-27,932,2410,0,1,"Футбольный клуб ""Локомотив"" Москва",PFK CSKA Moskva,0:1,other
+3043288,SFA,2017,Final,2018-05-19,371,987,2,0,Celtic FC,Motherwell FC,2:0,domestic_cup
+3045430,USC,2018,Final,2018-08-15,418,13,2,4,Real Madrid,Atlético de Madrid,2:4,international_cup
+3047699,FRCH,2018,Final,2018-08-04,583,162,4,0,Paris Saint-Germain,AS Monaco,4:0,other
+3052465,POSU,2018,Final,2018-08-04,720,3336,3,1,FC Porto,Desportivo Aves (- 2020),3:1,other
+3055009,NLSC,2018,Final,2018-08-04,383,234,5,6,PSV Eindhoven,Feyenoord Rotterdam,5:6,other
+3069371,DFL,2018,Final,2018-08-12,24,27,0,5,Eintracht Frankfurt,Bayern Munich,0:5,other
+3070220,GBCS,2018,Final,2018-08-05,631,281,0,2,Chelsea FC,Manchester City,0:2,other
+3070962,UKRS,2018,Final,2018-07-21,660,338,0,1,FC Shakhtar Donetsk,Dynamo Kyiv,0:1,
+3072773,FIWC,2017,Final,2018-07-15,3377,3556,4,2,France,Croatia,4:2,national_team_competition
+3074921,BESC,2018,Final,2018-07-22,2282,3057,2,1,Club Brugge KV,Standard Liège,2:1,other
+3122645,SCI,2018,Final,2019-01-16,506,5,1,0,Juventus FC,AC Milan,1:0,other
+3136571,KLUB,2018,Final,2018-12-22,418,2150,4,1,Real Madrid,Al-Ain FC,4:1,
+3150094,POCP,2018,Final,2019-01-26,720,336,2,4,FC Porto,Sporting CP,2:4,
+3162692,CDR,2018,Final,2019-05-25,131,1049,1,2,FC Barcelona,Valencia CF,1:2,domestic_cup
+3165153,NLP,2018,Final,2019-05-05,403,610,0,4,Willem II Tilburg,Ajax Amsterdam,0:4,domestic_cup
+3174348,DKP,2018,Final,2019-05-17,865,206,5,4,FC Midtjylland,Bröndby IF,5:4,domestic_cup
+3174643,FAC,2018,Final,2019-05-18,281,1010,6,0,Manchester City,Watford FC,6:0,domestic_cup
+3179584,DFB,2018,Final,2019-05-25,23826,27,0,3,RB Leipzig,Bayern Munich,0:3,domestic_cup
+3180032,CIT,2018,Final,2019-05-15,800,398,0,2,Atalanta BC,Società Sportiva Lazio S.p.A.,0:2,domestic_cup
+3180052,SFA,2018,Final,2019-05-25,43,371,1,2,Heart of Midlothian FC,Celtic FC,1:2,domestic_cup
+3180561,UKRP,2018,Final,2019-05-15,660,49364,4,0,FC Shakhtar Donetsk,Ingulets Petrove,4:0,domestic_cup
+3182926,FRCH,2019,Final,2019-08-03,583,273,2,1,Paris Saint-Germain,Stade Rennais FC,2:1,other
+3183105,CL,2018,Final,2019-06-01,148,31,0,2,Tottenham Hotspur,Liverpool FC,0:2,international_cup
+3184382,EL,2018,Final,2019-05-29,631,11,4,1,Chelsea FC,Arsenal FC,4:1,other
+3184897,GRP,2018,Final,2019-05-11,1091,2441,1,0,Panthessalonikios Athlitikos Omilos Konstantinoupoliton,Athlitiki Enosi Konstantinoupoleos,1:0,domestic_cup
+3187885,RUP,2018,Final,2019-05-22,932,11127,1,0,"Футбольный клуб ""Локомотив"" Москва",Ural Yekaterinburg,1:0,domestic_cup
+3189462,RUSS,2019,Final,2019-07-06,932,964,3,2,"Футбольный клуб ""Локомотив"" Москва",AO FK Zenit Sankt-Peterburg,3:2,other
+3190404,POSU,2019,Final,2019-08-04,294,336,5,0,SL Benfica,Sporting CP,5:0,other
+3192360,USC,2019,Final,2019-08-14,31,631,7,6,Liverpool FC,Chelsea FC,7:6,international_cup
+3193275,DFL,2019,Final,2019-08-03,16,27,2,0,Borussia Dortmund,Bayern Munich,2:0,other
+3194815,UKRS,2019,Final,2019-07-28,660,338,1,2,FC Shakhtar Donetsk,Dynamo Kyiv,1:2,
+3223952,BESC,2019,Final,2019-07-20,1184,354,3,0,KRC Genk,KV Mechelen,3:0,other
+3224106,NLSC,2019,Final,2019-07-27,610,383,2,0,Ajax Amsterdam,PSV Eindhoven,2:0,other
+3233287,GBCS,2019,Final,2019-08-04,31,281,5,6,Liverpool FC,Manchester City,5:6,other
+3278444,SCI,2019,Final,2019-12-22,506,398,1,3,Juventus FC,Società Sportiva Lazio S.p.A.,1:3,other
+3293376,KLUB,2019,Final,2019-12-21,31,614,1,0,Liverpool FC,Clube de Regatas do Flamengo,1:0,
+3304319,SUC,2019,Final,2020-01-12,418,13,4,1,Real Madrid,Atlético de Madrid,4:1,other
+3309599,POCP,2019,Final,2020-01-25,1075,720,1,0,SC Braga,FC Porto,1:0,
+3383750,DFB,2019,Final,2020-07-04,15,27,2,4,Bayer 04 Leverkusen,Bayern Munich,2:4,domestic_cup
+3383835,DKP,2019,Final,2020-07-01,5817,1053,2,0,Sönderjyske Fodbold,Aalborg BK,2:0,domestic_cup
+3384650,CIT,2019,Final,2020-06-17,6195,506,4,2,SSC Napoli,Juventus FC,4:2,domestic_cup
+3389486,GRP,2019,Final,2020-09-12,2441,683,0,1,Athlitiki Enosi Konstantinoupoleos,Olympiakos Syndesmos Filathlon Peiraios,0:1,domestic_cup
+3389765,UKRP,2019,Final,2020-07-07,338,2740,9,8,Dynamo Kyiv,Vorskla Poltava,9:8,domestic_cup
+3400379,RUP,2019,Final,2020-07-25,3719,964,0,1,FC Khimki (-2025),AO FK Zenit Sankt-Peterburg,0:1,domestic_cup
+3401687,FAC,2019,Final,2020-08-01,11,631,2,1,Arsenal FC,Chelsea FC,2:1,domestic_cup
+3403408,RUSS,2020,Final,2020-08-07,932,964,1,2,"Футбольный клуб ""Локомотив"" Москва",AO FK Zenit Sankt-Peterburg,1:2,other
+3416338,DFL,2020,Final,2020-09-30,27,16,3,2,Bayern Munich,Borussia Dortmund,3:2,other
+3419625,EL,2019,Final,2020-08-21,368,46,3,2,Sevilla FC,Inter Milan,3:2,other
+3421017,CL,2019,Final,2020-08-23,583,27,0,1,Paris Saint-Germain,Bayern Munich,0:1,international_cup
+3423860,USC,2020,Final,2020-09-24,27,368,2,1,Bayern Munich,Sevilla FC,2:1,international_cup
+3430487,GBCS,2020,Final,2020-08-29,11,31,6,5,Arsenal FC,Liverpool FC,6:5,other
+3476206,CDR,2019,Final,2021-04-03,621,681,0,1,Athletic Bilbao,Real Sociedad,0:1,domestic_cup
+3487670,SFA,2019,Final,2020-12-20,371,43,7,6,Celtic FC,Heart of Midlothian FC,7:6,domestic_cup
+3488720,SCI,2020,Final,2021-01-20,506,6195,2,0,Juventus FC,SSC Napoli,2:0,other
+3494519,POSU,2020,Final,2020-12-23,720,294,2,0,FC Porto,SL Benfica,2:0,other
+3504750,FRCH,2020,Final,2021-01-13,583,244,2,1,Paris Saint-Germain,Olympique Marseille,2:1,other
+3506295,SUC,2020,Final,2021-01-17,131,621,2,3,FC Barcelona,Athletic Bilbao,2:3,other
+3508335,POCP,2020,Final,2021-01-23,336,1075,1,0,Sporting CP,SC Braga,1:0,
+3519511,KLUB,2020,Final,2021-02-11,27,7055,1,0,Bayern Munich,Tigres UANL,1:0,
+3520038,CIT,2020,Final,2021-05-19,800,506,1,2,Atalanta BC,Juventus FC,1:2,domestic_cup
+3531491,CDR,2020,Final,2021-04-17,621,131,0,4,Athletic Bilbao,FC Barcelona,0:4,domestic_cup
+3538215,NLP,2020,Final,2021-04-18,610,499,2,1,Ajax Amsterdam,Vitesse Arnhem,2:1,domestic_cup
+3553565,DKP,2020,Final,2021-05-13,5724,5817,4,0,Randers FC,Sönderjyske Fodbold,4:0,domestic_cup
+3554787,FAC,2020,Final,2021-05-15,631,1003,0,1,Chelsea FC,Leicester City,0:1,domestic_cup
+3555538,RUP,2020,Final,2021-05-12,932,2696,3,1,"Футбольный клуб ""Локомотив"" Москва",PFK Krylya Sovetov Samara,3:1,domestic_cup
+3555566,UKRP,2020,Final,2021-05-13,338,10690,1,0,Dynamo Kyiv,Zorya Lugansk,1:0,domestic_cup
+3560009,DFB,2020,Final,2021-05-13,23826,16,1,4,RB Leipzig,Borussia Dortmund,1:4,domestic_cup
+3560075,GRP,2020,Final,2021-05-22,683,1091,1,2,Olympiakos Syndesmos Filathlon Peiraios,Panthessalonikios Athlitikos Omilos Konstantinoupoliton,1:2,domestic_cup
+3562547,CL,2020,Final,2021-05-29,281,631,0,1,Manchester City,Chelsea FC,0:1,international_cup
+3563783,EL,2020,Final,2021-05-26,1050,985,12,11,Villarreal CF,Manchester United,12:11,other
+3565547,SFA,2020,Final,2021-05-22,2578,903,1,0,St. Johnstone FC,Hibernian FC,1:0,domestic_cup
+3573730,FRCH,2021,Final,2021-08-01,1082,583,1,0,LOSC Lille,Paris Saint-Germain,1:0,other
+3575344,DFL,2021,Final,2021-08-17,16,27,1,3,Borussia Dortmund,Bayern Munich,1:3,other
+3578075,GBCS,2021,Final,2021-08-07,1003,281,1,0,Leicester City,Manchester City,1:0,other
+3583651,POSU,2021,Final,2021-07-31,336,1075,2,1,Sporting CP,SC Braga,2:1,other
+3596976,RUSS,2021,Final,2021-07-17,964,932,3,0,AO FK Zenit Sankt-Peterburg,"Футбольный клуб ""Локомотив"" Москва",3:0,other
+3604605,BESC,2021,Final,2021-07-17,2282,1184,3,2,Club Brugge KV,KRC Genk,3:2,other
+3605432,NLSC,2021,Final,2021-08-07,610,383,0,4,Ajax Amsterdam,PSV Eindhoven,0:4,other
+3605575,EURO,2020,Final,2021-07-11,3376,3299,4,3,Italy,England,4:3,national_team_competition
+3606208,UKRS,2025,Final,2021-09-22,660,338,3,0,FC Shakhtar Donetsk,Dynamo Kyiv,3:0,
+3639329,USC,2021,Final,2021-08-11,631,1050,7,6,Chelsea FC,Villarreal CF,7:6,international_cup
+3699285,SCI,2021,Final,2022-01-12,46,506,2,1,Inter Milan,Juventus FC,2:1,other
+3730819,SUC,2021,Final,2022-01-16,621,418,0,2,Athletic Bilbao,Real Madrid,0:2,other
+3741058,POCP,2021,Final,2022-01-29,294,336,1,2,SL Benfica,Sporting CP,1:2,
+3749946,KLUB,2021,Final,2022-02-12,631,1023,2,1,Chelsea FC,Sociedade Esportiva Palmeiras,2:1,
+3761906,NLP,2021,Final,2022-04-17,383,610,2,1,PSV Eindhoven,Ajax Amsterdam,2:1,domestic_cup
+3797585,SFA,2021,Final,2022-05-21,124,43,2,0,Rangers FC,Heart of Midlothian FC,2:0,domestic_cup
+3800178,CIT,2021,Final,2022-05-11,506,46,2,4,Juventus FC,Inter Milan,2:4,domestic_cup
+3800215,DFB,2021,Final,2022-05-21,60,23826,3,5,SC Freiburg,RB Leipzig,3:5,domestic_cup
+3801696,CDR,2021,Final,2022-04-23,150,1049,6,5,Real Betis Balompié,Valencia CF,6:5,domestic_cup
+3807372,GRP,2021,Final,2022-05-21,265,1091,1,0,Panathinaikos Athlitikos Omilos,Panthessalonikios Athlitikos Omilos Konstantinoupoliton,1:0,domestic_cup
+3812391,CL,2021,Final,2022-05-28,31,418,0,1,Liverpool FC,Real Madrid,0:1,international_cup
+3813154,EL,2021,Final,2022-05-18,24,124,6,5,Eintracht Frankfurt,Rangers FC,6:5,other
+3813155,UCOL,2021,Final,2022-05-25,12,234,1,0,Associazione Sportiva Roma,Feyenoord Rotterdam,1:0,other
+3813442,FAC,2021,Final,2022-05-14,631,31,5,6,Chelsea FC,Liverpool FC,5:6,domestic_cup
+3813957,FRCH,2022,Final,2022-07-31,583,995,4,0,Paris Saint-Germain,FC Nantes,4:0,other
+3816817,RUP,2021,Final,2022-05-29,232,121,2,1,FK Spartak Moskva,FK Dinamo Moskva,2:1,domestic_cup
+3818416,DKP,2021,Final,2022-05-26,173,865,3,4,Odense Boldklub,FC Midtjylland,3:4,domestic_cup
+3822486,DFL,2022,Final,2022-07-30,23826,27,3,5,RB Leipzig,Bayern Munich,3:5,other
+3825466,USC,2022,Final,2022-08-10,418,24,2,0,Real Madrid,Eintracht Frankfurt,2:0,international_cup
+3825563,RUSS,2022,Final,2022-07-09,964,232,4,0,AO FK Zenit Sankt-Peterburg,FK Spartak Moskva,4:0,other
+3835563,BESC,2022,Final,2022-07-17,2282,157,1,0,Club Brugge KV,KAA Gent,1:0,other
+3837323,NLSC,2022,Final,2022-07-30,610,383,3,5,Ajax Amsterdam,PSV Eindhoven,3:5,other
+3848893,SCI,2022,Final,2023-01-18,5,46,0,3,AC Milan,Inter Milan,0:3,other
+3887195,POSU,2022,Final,2022-07-30,720,7179,3,0,FC Porto,CD Tondela,3:0,other
+3889181,GBCS,2022,Final,2022-07-30,31,281,3,1,Liverpool FC,Manchester City,3:1,other
+3975879,FIWC,2021,Final,2022-12-18,3437,3377,7,5,Argentina,France,7:5,national_team_competition
+4001330,SUC,2022,Final,2023-01-15,418,131,1,3,Real Madrid,FC Barcelona,1:3,other
+4014321,POCP,2022,Final,2023-01-28,336,720,0,2,Sporting CP,FC Porto,0:2,
+4022149,KLUB,2022,Final,2023-02-11,418,1114,5,3,Real Madrid,Al-Hilal Saudi Football Club,5:3,
+4056454,NLP,2022,Final,2023-04-30,610,383,3,4,Ajax Amsterdam,PSV Eindhoven,3:4,domestic_cup
+4057488,GRP,2022,Final,2023-05-24,2441,1091,2,0,Athlitiki Enosi Konstantinoupoleos,Panthessalonikios Athlitikos Omilos Konstantinoupoliton,2:0,domestic_cup
+4064735,FAC,2022,Final,2023-06-03,281,985,2,1,Manchester City,Manchester United,2:1,domestic_cup
+4070233,DFB,2022,Final,2023-06-03,23826,24,2,0,RB Leipzig,Eintracht Frankfurt,2:0,domestic_cup
+4070772,CDR,2022,Final,2023-05-06,418,331,2,1,Real Madrid,CA Osasuna,2:1,domestic_cup
+4074869,SFA,2022,Final,2023-06-03,371,2451,3,1,Celtic FC,Inverness Caledonian Thistle FC,3:1,domestic_cup
+4077814,CL,2022,Final,2023-06-10,281,46,1,0,Manchester City,Inter Milan,1:0,international_cup
+4077919,RUP,2022,Final,2023-06-11,16704,2410,6,7,FK Krasnodar,PFK CSKA Moskva,6:7,domestic_cup
+4078230,DKP,2022,Final,2023-05-18,1053,190,0,1,Aalborg BK,FC Copenhagen,0:1,domestic_cup
+4078394,EL,2022,Final,2023-05-31,368,12,5,2,Sevilla FC,Associazione Sportiva Roma,5:2,other
+4078395,UCOL,2022,Final,2023-06-07,430,379,1,2,ACF Fiorentina,West Ham United,1:2,other
+4080529,CIT,2022,Final,2023-05-24,430,46,1,2,ACF Fiorentina,Inter Milan,1:2,domestic_cup
+4082955,NLSC,2023,Final,2023-08-04,234,383,0,1,Feyenoord Rotterdam,PSV Eindhoven,0:1,other
+4085971,DFL,2023,Final,2023-08-12,27,23826,0,3,Bayern Munich,RB Leipzig,0:3,other
+4087203,USC,2023,Final,2023-08-16,281,368,6,5,Manchester City,Sevilla FC,6:5,international_cup
+4087236,BESC,2023,Final,2023-07-23,1096,354,6,5,Royal Antwerp FC,KV Mechelen,6:5,other
+4093041,RUSS,2023,Final,2023-07-15,964,2410,5,4,AO FK Zenit Sankt-Peterburg,PFK CSKA Moskva,5:4,other
+4109912,POSU,2023,Final,2023-08-09,294,720,2,0,SL Benfica,FC Porto,2:0,other
+4149666,GBCS,2023,Final,2023-08-06,11,281,5,2,Arsenal FC,Manchester City,5:2,other
+4234876,FRCH,2023,Final,2024-01-03,583,415,2,0,Paris Saint-Germain,FC Toulouse,2:0,other
+4244600,KLUB,2023,Final,2023-12-22,281,2462,4,0,Manchester City,Fluminense Football Club,4:0,
+4260707,SUC,2023,Final,2024-01-14,418,131,4,1,Real Madrid,FC Barcelona,4:1,other
+4270616,SCI,2023,Final,2024-01-22,6195,46,0,1,SSC Napoli,Inter Milan,0:1,other
+4273822,CGB,2022,Final,2024-02-25,631,31,0,1,Chelsea FC,Liverpool FC,0:1,
+4273950,POCP,2023,Final,2024-01-27,1075,1465,6,5,SC Braga,GD Estoril Praia,6:5,
+4283905,AFAC,2024,Final,2024-02-10,15737,14162,1,3,Jordan,Qatar,1:3,national_team_competition
+4299874,NLP,2023,Final,2024-04-21,234,467,1,0,Feyenoord Rotterdam,NEC Nijmegen,1:0,domestic_cup
+4305202,GRP,2023,Final,2024-05-25,265,605,1,0,Panathinaikos Athlitikos Omilos,Aris Thessalonikis,1:0,domestic_cup
+4308543,CDR,2023,Final,2024-04-06,621,237,5,3,Athletic Bilbao,RCD Mallorca,5:3,domestic_cup
+4323506,DFB,2023,Final,2024-05-25,2,15,0,1,1.FC Kaiserslautern,Bayer 04 Leverkusen,0:1,domestic_cup
+4323825,UKRP,2023,Final,2024-05-15,2740,660,1,2,Vorskla Poltava,FC Shakhtar Donetsk,1:2,domestic_cup
+4326995,DKP,2023,Final,2024-05-09,1177,678,1,0,Silkeborg IF,Aarhus GF,1:0,domestic_cup
+4334126,FAC,2023,Final,2024-05-25,281,985,1,2,Manchester City,Manchester United,1:2,domestic_cup
+4336025,CIT,2023,Final,2024-05-15,800,506,0,1,Atalanta BC,Juventus FC,0:1,domestic_cup
+4343512,CL,2023,Final,2024-06-01,16,418,0,2,Borussia Dortmund,Real Madrid,0:2,international_cup
+4344179,EL,2023,Final,2024-05-22,800,15,3,0,Atalanta BC,Bayer 04 Leverkusen,3:0,other
+4344180,UCOL,2023,Final,2024-05-29,683,430,1,0,Olympiakos Syndesmos Filathlon Peiraios,ACF Fiorentina,1:0,other
+4346131,RUP,2023,Final,2024-06-02,2741,964,1,2,FK Baltika,AO FK Zenit Sankt-Peterburg,1:2,domestic_cup
+4352472,SFA,2023,Final,2024-05-25,371,124,1,0,Celtic FC,Rangers FC,1:0,domestic_cup
+53491,FIWC,2005,Final,2006-07-09,3376,3377,6,4,Italy,France,6:4,national_team_competition
+910204,EURO,2007,Final,2008-06-29,3262,3375,0,1,Germany,Spain,0:1,national_team_competition

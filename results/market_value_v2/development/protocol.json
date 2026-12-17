@@ -1,0 +1,30 @@
+{
+  "folds": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "history_features": [
+    "prior_value_m",
+    "prior_gap_days",
+    "second_prior_value_m",
+    "prior_change_m",
+    "prior_change_pct",
+    "prior_change_gap_days"
+  ],
+  "selection": "pooled row-weighted development MAE, then RMSE",
+  "winners": [
+    {
+      "cohort": "all_with_history",
+      "model": "History_HGB_change"
+    },
+    {
+      "cohort": "common_with_history",
+      "model": "History_Advanced_HGB_change"
+    }
+  ],
+  "test_used": false,
+  "evaluation": "sequential prior observed valuations allowed within each fold; no model refit during fold",
+  "scope": "prior-value available records only; V1 test already viewed, new prospective holdout required"
+}

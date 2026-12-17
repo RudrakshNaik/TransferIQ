@@ -1,0 +1,4 @@
+split,valuation_rows,mapped_rows,advanced_rows,advanced_fraction
+test,2659,2480,2450,0.9213990221887928
+train,7219,6821,6551,0.9074664080897631
+validation,1248,1169,1142,0.9150641025641025

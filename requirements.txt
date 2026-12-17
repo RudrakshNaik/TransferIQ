@@ -1,0 +1,9 @@
+# Runtime requirements for the TransferIQ API (backend/).
+# Tested with Python 3.14.7. Install inside a virtual environment.
+fastapi==0.168.0
+uvicorn==0.55.0
+SQLAlchemy==2.1.10
+PyMySQL==1.2.4
+cryptography==51.0.1   # needed by PyMySQL for MySQL 8 password authentication
+pandas==3.1.2
+numpy==2.5.5

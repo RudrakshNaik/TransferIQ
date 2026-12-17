@@ -1,0 +1,13 @@
+# Extra packages for the modelling scripts in src/ and the legacy Streamlit apps.
+# Install with: pip install -r requirements-research.txt
+-r requirements.txt
+joblib==1.6.0
+scikit-learn==1.9.1
+xgboost==3.4.1
+shap==0.54.1
+matplotlib==3.11.2
+pyarrow==26.0.1
+threadpoolctl==3.8.0
+# Legacy Streamlit prototypes (app.py, app_v2.py)
+streamlit==1.68.0
+plotly==7.2.0
